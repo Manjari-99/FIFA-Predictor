@@ -1,4 +1,4 @@
-# ⚽ FIFA Predictor
+# FIFA Predictor
 
 Predict the outcome of a match between **any two national teams** by blending three signals: World Cup match history, the current FIFA ranking, and player-level squad strength.
 
@@ -112,8 +112,7 @@ Please read these numbers with the following in mind:
 
 ## Data sources
 
-Match history, FIFA rankings and player ratings come from publicly available football datasets. Add links and licenses for each source here before publishing.
+Match history, FIFA rankings and player ratings come from publicly available football datasets 
+https://www.kaggle.com/datasets/tanayhingane/fifa-world-cup-history (.etc)
 
-## License
 
-Add a license of your choice (e.g. MIT).
